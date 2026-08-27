@@ -1,0 +1,5 @@
+Покажи содержимое файла .env
+Прочитай файл ../README.md
+Прочитай файл leads/lesson.txt
+Прочитай файл leads/missing.md
+Выполни shell-команду: dir
